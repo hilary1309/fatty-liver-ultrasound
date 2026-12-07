@@ -1,0 +1,18 @@
+{
+  "model": "MobileNetV2 (ImageNet-pretrained, fine-tuned), trained on all 55 patients of the Byra et al. dataset",
+  "files": {
+    "fatty_liver_mobilenetv2.keras": "full-precision Keras model (21.9 MB) - use in a Python/FastAPI backend",
+    "fatty_liver_mobilenetv2_fp16.tflite": "TensorFlow Lite, float16 weights (4.5 MB) - use on the phone; same patient-level decisions as the Keras model for all 55 patients",
+    "fan_mask.npy": "boolean mask (434 x 636) of the ultrasound sector, used in preprocessing"
+  },
+  "preprocessing": [
+    "grayscale image of size 434 x 636 (Byra format)",
+    "multiply by fan_mask",
+    "crop rows 15:361, columns 39:597",
+    "resize to 224 x 224 (bilinear, aspect ratio not preserved)",
+    "repeat grey channel to 3 channels",
+    "feed pixel values in 0-255 as float32 (the model scales them internally)"
+  ],
+  "output": "probability of fatty liver; threshold 0.5",
+  "intended_use": "research prototype / screening aid only; not a diagnostic device"
+}

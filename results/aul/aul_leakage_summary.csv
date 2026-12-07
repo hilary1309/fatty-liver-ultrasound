@@ -1,0 +1,6 @@
+,leak,leak,img_auc,img_auc,img_balanced_accuracy,img_balanced_accuracy,img_sensitivity,img_sensitivity,img_specificity,img_specificity,orig_auc,orig_auc,orig_balanced_accuracy,orig_balanced_accuracy,orig_sensitivity,orig_sensitivity,orig_specificity,orig_specificity
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+condition,,,,,,,,,,,,,,,,,,
+"A. Pre-augmented, random split",1.0,0.0,0.967,0.0,0.913,0.002,0.864,0.004,0.963,0.008,0.975,0.003,0.935,0.004,0.881,0.008,0.99,0.0
+"B. Pre-augmented, split by original",0.0,0.0,0.908,0.009,0.777,0.025,0.908,0.01,0.645,0.04,0.933,0.008,0.816,0.035,0.932,0.022,0.7,0.047
+C. Standard (no pre-augmentation),0.0,0.0,0.87,0.016,0.678,0.092,0.922,0.052,0.433,0.236,0.87,0.016,0.678,0.092,0.922,0.052,0.433,0.236
